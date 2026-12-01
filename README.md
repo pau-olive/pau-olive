@@ -64,8 +64,8 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <p><sub>TypeScript · Node.js · React · Vite</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/pau-olive/jarvis-control"><img src="https://raw.githubusercontent.com/pau-olive/jarvis-control/main/docs/cover.png" alt="jarvis-control"></a>
-<h3><a href="https://github.com/pau-olive/jarvis-control">jarvis-control</a></h3>
+<a href="https://github.com/pau-olive/jarvis-control"><img src="https://raw.githubusercontent.com/pau-olive/jarvis-control/main/docs/cover.png" alt="Jarvis Control"></a>
+<h3><a href="https://github.com/pau-olive/jarvis-control">Jarvis Control</a></h3>
 <p>Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.</p>
 <p><sub>Python · Bash · PowerShell · systemd</sub></p>
 </td>
@@ -133,7 +133,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 | [Buscacorreos](https://github.com/pau-olive/buscacorreos) | Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo. | JavaScript, Chrome Manifest V3, Node.js, Playwright | Funcional |
 | [Gestor de entregas del campus](https://github.com/pau-olive/gestor-entregas-campus) | CLI para estudiantes que ordena las actividades del curso por módulo, da de alta las tareas nuevas del campus Moodle y genera un panel con lo que vence. | Python, Moodle API, HTML, rclone | Funcional |
 | [Homelab scripts](https://github.com/pau-olive/homelab-scripts) | Scripts de administración de un servidor de casa: DNS dinámico, Oracle Cloud, Minecraft, backups, Syncthing, Jellyfin con GPU remota y Windows clonados. | Bash, Python, PowerShell, rsync | En producción |
-| [jarvis-control](https://github.com/pau-olive/jarvis-control) | Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz. | Python, Bash, PowerShell, systemd | En producción |
+| [Jarvis Control](https://github.com/pau-olive/jarvis-control) | Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz. | Python, Bash, PowerShell, systemd | En producción |
 | [KingStar Discover](https://github.com/pau-olive/kingstar-discover) | App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados. | Python, PyQt6, Playwright, FastAPI | Funcional |
 | [Panel de proyectos](https://github.com/pau-olive/panel-proyectos) | Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor. | Python, JavaScript, HTML, CSS | Funcional |
 | [Switch homelab](https://github.com/pau-olive/switch-homelab) | Servidor de casa para la Nintendo Switch: instalación por red con login, juego online por LAN emulada y diagnóstico de un cuelgue de Vulkan. | Docker Compose, Bash, nginx, Python | En producción |
