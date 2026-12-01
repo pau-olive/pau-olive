@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-38bdf8?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-0A66C2?style=flat-square&logo=linkedin"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-14-818cf8?style=flat-square">
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-17-818cf8?style=flat-square">
 </p>
 
 ## Quién soy
@@ -50,6 +50,12 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <p>App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador.</p>
 <p><sub>TypeScript · Node.js · React · Vite</sub></p>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/jarvis-control"><img src="https://raw.githubusercontent.com/pau-olive/jarvis-control/main/docs/cover.png" alt="jarvis-control"></a>
+<h3><a href="https://github.com/pau-olive/jarvis-control">jarvis-control</a></h3>
+<p>Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.</p>
+<p><sub>Python · Bash · PowerShell · systemd</sub></p>
+</td>
 </tr>
 </table>
 
@@ -67,7 +73,15 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
 | [Altavoz](https://github.com/pau-olive/altavoz-redes) | Motor de DMs a seguidores de Instagram, respuestas a comentarios y publicación en TikTok con límites humanos y simulación por defecto. | Python, Playwright, SQLite, Claude API | Funcional |
+| [Buscacorreos](https://github.com/pau-olive/buscacorreos) | Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo. | JavaScript, Chrome Manifest V3, Node.js, Playwright | Funcional |
+| [jarvis-control](https://github.com/pau-olive/jarvis-control) | Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz. | Python, Bash, PowerShell, systemd | En producción |
 | [Panel de proyectos](https://github.com/pau-olive/panel-proyectos) | Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor. | Python, JavaScript, HTML, CSS | Funcional |
+
+### Juegos
+
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [Moonlight-Switch Gyro](https://github.com/pau-olive/moonlight-switch-gyro) | Fork de Moonlight-Switch que envía al PC el giroscopio de cada mando de la Nintendo Switch, incluido un Joy-Con suelto. | C++17, libnx, borealis, moonlight-common-c | Funcional |
 
 ### Infraestructura, redes y ciberseguridad
 
