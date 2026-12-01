@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-38bdf8?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-0A66C2?style=flat-square&logo=linkedin"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-27-818cf8?style=flat-square">
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-29-818cf8?style=flat-square">
 </p>
 
 ## Quién soy
@@ -93,6 +93,14 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/pau-olive/codi-vermell"><img src="https://raw.githubusercontent.com/pau-olive/codi-vermell/main/docs/cover.png" alt="Codi Vermell"></a>
+<h3><a href="https://github.com/pau-olive/codi-vermell">Codi Vermell</a></h3>
+<p>Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis.</p>
+<p><sub>JavaScript · Three.js · Node.js · WebGL</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/pau-olive/kingstar-discover"><img src="https://raw.githubusercontent.com/pau-olive/kingstar-discover/main/docs/cover.png" alt="KingStar Discover"></a>
 <h3><a href="https://github.com/pau-olive/kingstar-discover">KingStar Discover</a></h3>
 <p>App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados.</p>
@@ -124,6 +132,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
 | [Teselia Equipo](https://github.com/pau-olive/teselia-equipo-app) | App móvil del equipo comercial de una empresa inmobiliaria (anonimizada): clientes, activos, agenda, tareas y llamadas con revisión por IA. | TypeScript, React Native, Expo, Kotlin | Funcional |
+| [Urban Barber](https://github.com/pau-olive/urban-barber-app) · [demo](https://pau-olive.github.io/urban-barber-app/) | App móvil de reservas y panel de gestión para una barbería, con versión web y modo demo. | TypeScript, React Native, Expo, expo-router | Funcional |
 
 ### Automatización y sistemas
 
@@ -148,6 +157,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
+| [Codi Vermell](https://github.com/pau-olive/codi-vermell) · [demo](https://pau-olive.github.io/codi-vermell/) | Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis. | JavaScript, Three.js, Node.js, WebGL | Funcional |
 | [Moonlight-Switch Gyro](https://github.com/pau-olive/moonlight-switch-gyro) | Fork de Moonlight-Switch que envía al PC el giroscopio de cada mando de la Nintendo Switch, incluido un Joy-Con suelto. | C++17, libnx, borealis, moonlight-common-c | Funcional |
 
 ### Infraestructura, redes y ciberseguridad
