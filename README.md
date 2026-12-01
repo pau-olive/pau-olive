@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/banner.svg" alt="Pau Olivé Moreno - agentes, productos y automatización con IA" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Pau Olivé Moreno - agentes, productos y automatización con IA" width="100%"></p>
 
 <p align="center">
-  <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-38bdf8?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-0A66C2?style=flat-square&logo=linkedin"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-29-818cf8?style=flat-square">
+  <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-18181b?style=flat-square&labelColor=09090b"></a>
+  <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-18181b?style=flat-square&logo=linkedin&labelColor=09090b"></a>
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-32-18181b?style=flat-square&labelColor=09090b">
 </p>
 
 ## Quién soy
@@ -23,22 +23,7 @@ frontend  React · TypeScript · Vite · Expo / React Native
 infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seguridad
 ```
 
-<p align="left">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white">
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
-  <img alt="Expo" src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white">
-</p>
+<p align="left"><img alt="Tecnologías" src="https://skillicons.dev/icons?i=python,ts,fastapi,react,nodejs,pytorch,sklearn,postgres,supabase,docker,linux,nginx,cloudflare,githubactions&theme=dark&perline=14"></p>
 
 ## Proyectos destacados
 
@@ -93,13 +78,19 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/pau-olive/segundea"><img src="https://raw.githubusercontent.com/pau-olive/segundea/main/docs/cover.png" alt="Segundea"></a>
+<h3><a href="https://github.com/pau-olive/segundea">Segundea</a></h3>
+<p>Radar del mercado de segunda mano que tasa por ventas reales, ordena oportunidades por beneficio neto y negocia en borrador.</p>
+<p><sub>Python · FastAPI · PostgreSQL · React</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/pau-olive/codi-vermell"><img src="https://raw.githubusercontent.com/pau-olive/codi-vermell/main/docs/cover.png" alt="Codi Vermell"></a>
 <h3><a href="https://github.com/pau-olive/codi-vermell">Codi Vermell</a></h3>
 <p>Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis.</p>
 <p><sub>JavaScript · Three.js · Node.js · WebGL</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/pau-olive/kingstar-discover"><img src="https://raw.githubusercontent.com/pau-olive/kingstar-discover/main/docs/cover.png" alt="KingStar Discover"></a>
 <h3><a href="https://github.com/pau-olive/kingstar-discover">KingStar Discover</a></h3>
@@ -141,9 +132,11 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 | [Altavoz](https://github.com/pau-olive/altavoz-redes) | Motor de DMs a seguidores de Instagram, respuestas a comentarios y publicación en TikTok con límites humanos y simulación por defecto. | Python, Playwright, SQLite, Claude API | Funcional |
 | [Buscacorreos](https://github.com/pau-olive/buscacorreos) | Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo. | JavaScript, Chrome Manifest V3, Node.js, Playwright | Funcional |
 | [Gestor de entregas del campus](https://github.com/pau-olive/gestor-entregas-campus) | CLI para estudiantes que ordena las actividades del curso por módulo, da de alta las tareas nuevas del campus Moodle y genera un panel con lo que vence. | Python, Moodle API, HTML, rclone | Funcional |
+| [Homelab scripts](https://github.com/pau-olive/homelab-scripts) | Scripts de administración de un servidor de casa: DNS dinámico, Oracle Cloud, Minecraft, backups, Syncthing, Jellyfin con GPU remota y Windows clonados. | Bash, Python, PowerShell, rsync | En producción |
 | [jarvis-control](https://github.com/pau-olive/jarvis-control) | Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz. | Python, Bash, PowerShell, systemd | En producción |
 | [KingStar Discover](https://github.com/pau-olive/kingstar-discover) | App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados. | Python, PyQt6, Playwright, FastAPI | Funcional |
 | [Panel de proyectos](https://github.com/pau-olive/panel-proyectos) | Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor. | Python, JavaScript, HTML, CSS | Funcional |
+| [Switch homelab](https://github.com/pau-olive/switch-homelab) | Servidor de casa para la Nintendo Switch: instalación por red con login, juego online por LAN emulada y diagnóstico de un cuelgue de Vulkan. | Docker Compose, Bash, nginx, Python | En producción |
 
 ### Datos y vídeo
 
@@ -151,6 +144,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 |---|---|---|---|
 | [GamePulse Video](https://github.com/pau-olive/gamepulse-video) · [demo](https://pau-olive.github.io/gamepulse-video/) | Vídeo explicativo de 17 minutos generado por código: escenas HTML animadas, voz sintética y render fotograma a fotograma. | JavaScript, Python, Playwright, ffmpeg | Funcional |
 | [Mirador](https://github.com/pau-olive/mirador-datos-inmobiliarios) | Plataforma de datos inmobiliarios: conectores de portales, deduplicación entre portales y valoración por comparables. | Python, httpx, selectolax, PostgreSQL | Funcional |
+| [Segundea](https://github.com/pau-olive/segundea) · [demo](https://pau-olive.github.io/segundea/) | Radar del mercado de segunda mano que tasa por ventas reales, ordena oportunidades por beneficio neto y negocia en borrador. | Python, FastAPI, PostgreSQL, React | Funcional |
 | [Vídeos didácticos de IA](https://github.com/pau-olive/videos-didacticos-ia) | Quince vídeos de repaso de IA y Big Data escritos como código, con animaciones de Manim y voz en español generada por TTS. | Python, Manim, edge-tts, PyAV | Funcional |
 
 ### Juegos
