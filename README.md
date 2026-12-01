@@ -1,53 +1,101 @@
-# Pau Olivé Moreno
+<p align="center"><img src="assets/banner.svg" alt="Pau Olivé Moreno - agentes, productos y automatización con IA" width="100%"></p>
 
-**Administrador de Sistemas | Especialista en Linux, Redes, Servidores y Bases de Datos**
+<p align="center">
+  <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-38bdf8?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-0A66C2?style=flat-square&logo=linkedin"></a>
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-14-818cf8?style=flat-square">
+</p>
 
-¡Hola! Soy Pau Olivé Moreno, un apasionado de la administración de sistemas y las infraestructuras TI con sede en Barcelona. Me encanta transformar entornos complejos en soluciones robustas, seguras y escalables. Mi enfoque combina el mundo on-premise (Linux, redes, servidores) con el cloud (AWS, Azure, automatización y DevOps), siempre poniendo el foco en la **ciberseguridad** y la alta disponibilidad.
+## Quién soy
 
-Me motiva especialmente construir sistemas resilientes: desde servidores de correo y DNS hasta clústers NoSQL distribuidos. Disfruto el reto de configurar servicios clásicos con las mejores prácticas de seguridad (chroot, FTPS, hardening, autenticación segura) y prepararlos para entornos híbridos y cloud-native. Cada proyecto que hago lo documento con detalle, pruebas reales y capturas paso a paso para que sea 100% reproducible.
+Construyo productos que usan IA de verdad: agentes que trabajan solos en un servidor, asistentes que controlan mis equipos, motores de datos que valoran mercados y apps que acaban en las tiendas. Vengo de la administración de sistemas, así que no me quedo en el prototipo: cada proyecto lo despliego, lo monitorizo y lo mantengo en producción en mi propio servidor.
 
-Estos proyectos reflejan mi forma de trabajar: documentación clara, enfoque en seguridad, alta disponibilidad y ganas de aprender y mejorar continuamente.
+- Técnico de Cloud e IA: integro modelos de lenguaje en procesos de empresa y despliego la infraestructura que los sostiene.
+- Estudiando el Máster FP en Inteligencia Artificial y Big Data (Monlau), después del CFGS en Administración de Sistemas con especialización en Ciberseguridad.
+- Trabajo a diario con agentes de código (Claude Code, Codex, OpenCode) orquestados en paralelo: yo diseño, reviso y verifico; ellos multiplican la velocidad.
+- Todo lo que publico está documentado, se puede arrancar en local con un modo demo y no lleva ni un dato sensible.
 
-### Habilidades clave
-- **Sistemas Linux** (Ubuntu, Debian) – Hardening, automatización con Bash/Ansible
-- **Redes** – DNS (Bind9 master-slave), DHCP (relay/multi-segmento), FTP seguro (vsftpd + xinetd), NAT/rutas
-- **Servidores** – Postfix/Dovecot (correo con listas de distribución), Bind9 (DNS), vsftpd/xinetd (FTP/TFTP), Clonezilla (clonación)
-- **Bases de datos** – MongoDB distribuido (Replica Set + Sharded Cluster)
-- **Cloud & DevOps** – Base sólida para AWS VPC, Azure Networking, CI/CD y contenedores
-- **Ciberseguridad** – Chroot, FTPS, autenticación segura, verificación de servicios y hardening
+```text
+enfoque   agentes de IA · RAG · automatización · productos SaaS · MLOps
+modelos   Claude · GPT · Gemini · modelos locales (llama.cpp, MLX, Ollama)
+backend   Python · FastAPI · Node.js · PostgreSQL · SQLite · Supabase
+frontend  React · TypeScript · Vite · Expo / React Native
+infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seguridad
+```
 
-### Portafolio Web Profesional
-He creado una página web personal para presentar todos mis proyectos de forma visual y atractiva. Puedes visitarla aquí:
+<p align="left">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
+  <img alt="Expo" src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white">
+</p>
 
-🌐 **https://pau-olive.github.io**  
-*(Portafolio online con todas las portadas, enlaces directos a los repositorios y más detalles sobre cada proyecto)*
+## Proyectos destacados
 
-### Proyectos destacados
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/jarvis-chats"><img src="https://raw.githubusercontent.com/pau-olive/jarvis-chats/main/docs/cover.png" alt="Jarvis Chats"></a>
+<h3><a href="https://github.com/pau-olive/jarvis-chats">Jarvis Chats</a></h3>
+<p>App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador.</p>
+<p><sub>TypeScript · Node.js · React · Vite</sub></p>
+</td>
+</tr>
+</table>
 
-[![Clúster MongoDB Distribuido](https://raw.githubusercontent.com/pau-olive/mongodb-distribuido/main/cover.png)](https://github.com/pau-olive/mongodb-distribuido)  
-*Replica Set con árbitro, Clúster Sharded, alta disponibilidad y escalabilidad horizontal*
+## Todos los proyectos
 
-[![Clonación de Equipos con Clonezilla](https://raw.githubusercontent.com/pau-olive/clonacion-clonezilla/main/cover.png)](https://github.com/pau-olive/clonacion-clonezilla)  
-*Clonación de discos vía USB y por red con soporte DHCP multicast – Tutorial práctico*
+### IA y agentes
 
-[![Servidor de Correo y Listas de Distribución](https://raw.githubusercontent.com/pau-olive/correo-postfix-dovecot-listas-distribucion/main/cover.png)](https://github.com/pau-olive/correo-postfix-dovecot-listas-distribucion)  
-*Postfix + Dovecot con autenticación segura, dominios virtuales y listas de distribución*
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [Estudia Mac](https://github.com/pau-olive/estudia-mac) | Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo. | Python, FastAPI, SQLite, Claude | Funcional |
+| [Jarvis Chats](https://github.com/pau-olive/jarvis-chats) | App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador. | TypeScript, Node.js, React, Vite | En producción |
 
-[![Servidor DHCP con Relay](https://raw.githubusercontent.com/pau-olive/dhcp-relay-multi-segmento/main/cover.png)](https://github.com/pau-olive/dhcp-relay-multi-segmento)  
-*Pools de IP, relay agent, NAT, rutas estáticas y enrutamiento entre segmentos*
+### Automatización y sistemas
 
-[![Servidor DNS con BIND](https://raw.githubusercontent.com/pau-olive/configuracion-dns-bind/main/cover.png)](https://github.com/pau-olive/configuracion-dns-bind)  
-*Zonas directa e inversa, registros A/CNAME/PTR, master-slave y verificación*
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [Altavoz](https://github.com/pau-olive/altavoz-redes) | Motor de DMs a seguidores de Instagram, respuestas a comentarios y publicación en TikTok con límites humanos y simulación por defecto. | Python, Playwright, SQLite, Claude API | Funcional |
+| [Panel de proyectos](https://github.com/pau-olive/panel-proyectos) | Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor. | Python, JavaScript, HTML, CSS | Funcional |
 
-[![Servidor FTP/TFTP Seguro](https://raw.githubusercontent.com/pau-olive/ftp-vsftpd-xinetd/main/cover.png)](https://github.com/pau-olive/ftp-vsftpd-xinetd)  
-*Configuración segura con vsftpd, chroot, FTPS y TFTP vía xinetd*
+### Infraestructura, redes y ciberseguridad
 
-Más proyectos en desarrollo 🚀
+La base sobre la que construyo lo demás: servicios clásicos montados a mano, documentados paso a paso y con pruebas reales.
 
-### Contacto
-- 📧 Email: pauolivez@gmail.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/pauolivé
+| Proyecto | Qué es |
+|---|---|
+| [MongoDB distribuido](https://github.com/pau-olive/mongodb-distribuido) | Replica Set con árbitro y clúster sharded para alta disponibilidad. |
+| [Correo con Postfix y Dovecot](https://github.com/pau-olive/correo-postfix-dovecot-listas-distribucion) | Dominios virtuales, listas de distribución y autenticación segura. |
+| [DNS autoritativo con Bind9](https://github.com/pau-olive/configuracion-dns-bind) | Zonas directa e inversa, registros A/CNAME/PTR y maestro-esclavo. |
+| [DHCP con relay multisegmento](https://github.com/pau-olive/dhcp-relay-multi-segmento) | Linux y Windows, pools, NAT y enrutamiento entre segmentos. |
+| [FTP y TFTP seguros](https://github.com/pau-olive/ftp-vsftpd-xinetd) | vsftpd con chroot y FTPS, TFTP con xinetd. |
+| [Hardening de SSH](https://github.com/pau-olive/ssh-hardening-seguridad) | Contramedidas contra fuerza bruta: fail2ban, claves y puerto. |
+| [Hardening de FTP](https://github.com/pau-olive/ftp-hardening-seguridad) | Análisis de vulnerabilidades y bastionado del servicio FTP. |
+| [Auditoría de red con Wireshark](https://github.com/pau-olive/wireshark-network-auditing) | DHCP, DNS e intercepción de login HTTP. |
+| [Pentesting con Metasploit](https://github.com/pau-olive/Actividad-Metasploit) | Explotación controlada en laboratorio. |
+| [Clonación con Clonezilla](https://github.com/pau-olive/clonacion-clonezilla) | Clonado por USB y por red con DHCP multicast. |
 
-¡Gracias por visitar mi perfil! Si te interesa colaborar, discutir algún proyecto, hablar sobre sistemas, redes, cloud o ciberseguridad, ¡no dudes en escribirme! Estoy abierto a oportunidades, ideas y charlas técnicas. 😊
+## Cómo trabajo
 
-Última actualización: Enero 2026
+1. **Problema real primero.** Casi todo nace de algo que yo o alguien cercano necesitaba resolver.
+2. **Producción, no maqueta.** Servicios con systemd o Docker, copias de seguridad, vigilancia y avisos al móvil.
+3. **IA con red de seguridad.** Modo borrador, confirmación humana para acciones con consecuencias y alternativas sin IA cuando falla.
+4. **Verificado.** Cada repo se clona en limpio y se arranca siguiendo su README antes de publicarse.
+
+## Contacto
+
+- Web y porfolio: [pau-olive.github.io](https://pau-olive.github.io)
+- LinkedIn: [Pau Olivé](https://www.linkedin.com/in/pauoliv%C3%A9/)
+- Correo: a través de la web
+
