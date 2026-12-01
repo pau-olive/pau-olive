@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-38bdf8?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-0A66C2?style=flat-square&logo=linkedin"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-17-818cf8?style=flat-square">
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-27-818cf8?style=flat-square">
 </p>
 
 ## Quién soy
@@ -45,6 +45,34 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/pau-olive/faro-asistente-ia"><img src="https://raw.githubusercontent.com/pau-olive/faro-asistente-ia/main/docs/cover.png" alt="Faro"></a>
+<h3><a href="https://github.com/pau-olive/faro-asistente-ia">Faro</a></h3>
+<p>Asistente de IA para un CRM inmobiliario que consulta la base de datos con los permisos de quien pregunta.</p>
+<p><sub>Node.js · Claude Agent SDK · MCP · SQLite</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/mirador-datos-inmobiliarios"><img src="https://raw.githubusercontent.com/pau-olive/mirador-datos-inmobiliarios/main/docs/cover.png" alt="Mirador"></a>
+<h3><a href="https://github.com/pau-olive/mirador-datos-inmobiliarios">Mirador</a></h3>
+<p>Plataforma de datos inmobiliarios: conectores de portales, deduplicación entre portales y valoración por comparables.</p>
+<p><sub>Python · httpx · selectolax · PostgreSQL</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/teselia-plataforma-inmobiliaria"><img src="https://raw.githubusercontent.com/pau-olive/teselia-plataforma-inmobiliaria/main/docs/cover.png" alt="Teselia"></a>
+<h3><a href="https://github.com/pau-olive/teselia-plataforma-inmobiliaria">Teselia</a></h3>
+<p>Plataforma web de activos inmobiliarios y CRM de inversores, desarrollada para una empresa del sector (anonimizada).</p>
+<p><sub>TypeScript · Next.js · React · Tailwind CSS</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/eco-linea-ia"><img src="https://raw.githubusercontent.com/pau-olive/eco-linea-ia/main/docs/cover.png" alt="Eco"></a>
+<h3><a href="https://github.com/pau-olive/eco-linea-ia">Eco</a></h3>
+<p>Asistente telefónico con IA que llama o contesta por una línea móvil real, conversa en español y cualifica el contacto.</p>
+<p><sub>Python · FastAPI · faster-whisper · Asterisk</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/pau-olive/jarvis-chats"><img src="https://raw.githubusercontent.com/pau-olive/jarvis-chats/main/docs/cover.png" alt="Jarvis Chats"></a>
 <h3><a href="https://github.com/pau-olive/jarvis-chats">Jarvis Chats</a></h3>
 <p>App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador.</p>
@@ -57,6 +85,20 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 <p><sub>Python · Bash · PowerShell · systemd</sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/open-profit"><img src="https://raw.githubusercontent.com/pau-olive/open-profit/main/docs/cover.png" alt="Open Profit"></a>
+<h3><a href="https://github.com/pau-olive/open-profit">Open Profit</a></h3>
+<p>SaaS para vendedores de Amazon que encuentra productos rentables comparando tiendas online con 10 mercados de Amazon.</p>
+<p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/pau-olive/kingstar-discover"><img src="https://raw.githubusercontent.com/pau-olive/kingstar-discover/main/docs/cover.png" alt="KingStar Discover"></a>
+<h3><a href="https://github.com/pau-olive/kingstar-discover">KingStar Discover</a></h3>
+<p>App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados.</p>
+<p><sub>Python · PyQt6 · Playwright · FastAPI</sub></p>
+</td>
+</tr>
 </table>
 
 ## Todos los proyectos
@@ -65,8 +107,23 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
+| [Eco](https://github.com/pau-olive/eco-linea-ia) | Asistente telefónico con IA que llama o contesta por una línea móvil real, conversa en español y cualifica el contacto. | Python, FastAPI, faster-whisper, Asterisk | Prototipo |
 | [Estudia Mac](https://github.com/pau-olive/estudia-mac) | Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo. | Python, FastAPI, SQLite, Claude | Funcional |
+| [Faro](https://github.com/pau-olive/faro-asistente-ia) | Asistente de IA para un CRM inmobiliario que consulta la base de datos con los permisos de quien pregunta. | Node.js, Claude Agent SDK, MCP, SQLite | Funcional |
 | [Jarvis Chats](https://github.com/pau-olive/jarvis-chats) | App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador. | TypeScript, Node.js, React, Vite | En producción |
+
+### Web y SaaS
+
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [Open Profit](https://github.com/pau-olive/open-profit) | SaaS para vendedores de Amazon que encuentra productos rentables comparando tiendas online con 10 mercados de Amazon. | Python, FastAPI, PostgreSQL, SQLAlchemy | En producción |
+| [Teselia](https://github.com/pau-olive/teselia-plataforma-inmobiliaria) | Plataforma web de activos inmobiliarios y CRM de inversores, desarrollada para una empresa del sector (anonimizada). | TypeScript, Next.js, React, Tailwind CSS | Funcional |
+
+### Apps móviles
+
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [Teselia Equipo](https://github.com/pau-olive/teselia-equipo-app) | App móvil del equipo comercial de una empresa inmobiliaria (anonimizada): clientes, activos, agenda, tareas y llamadas con revisión por IA. | TypeScript, React Native, Expo, Kotlin | Funcional |
 
 ### Automatización y sistemas
 
@@ -74,8 +131,18 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 |---|---|---|---|
 | [Altavoz](https://github.com/pau-olive/altavoz-redes) | Motor de DMs a seguidores de Instagram, respuestas a comentarios y publicación en TikTok con límites humanos y simulación por defecto. | Python, Playwright, SQLite, Claude API | Funcional |
 | [Buscacorreos](https://github.com/pau-olive/buscacorreos) | Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo. | JavaScript, Chrome Manifest V3, Node.js, Playwright | Funcional |
+| [Gestor de entregas del campus](https://github.com/pau-olive/gestor-entregas-campus) | CLI para estudiantes que ordena las actividades del curso por módulo, da de alta las tareas nuevas del campus Moodle y genera un panel con lo que vence. | Python, Moodle API, HTML, rclone | Funcional |
 | [jarvis-control](https://github.com/pau-olive/jarvis-control) | Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz. | Python, Bash, PowerShell, systemd | En producción |
+| [KingStar Discover](https://github.com/pau-olive/kingstar-discover) | App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados. | Python, PyQt6, Playwright, FastAPI | Funcional |
 | [Panel de proyectos](https://github.com/pau-olive/panel-proyectos) | Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor. | Python, JavaScript, HTML, CSS | Funcional |
+
+### Datos y vídeo
+
+| Proyecto | Qué es | Tecnologías | Estado |
+|---|---|---|---|
+| [GamePulse Video](https://github.com/pau-olive/gamepulse-video) · [demo](https://pau-olive.github.io/gamepulse-video/) | Vídeo explicativo de 17 minutos generado por código: escenas HTML animadas, voz sintética y render fotograma a fotograma. | JavaScript, Python, Playwright, ffmpeg | Funcional |
+| [Mirador](https://github.com/pau-olive/mirador-datos-inmobiliarios) | Plataforma de datos inmobiliarios: conectores de portales, deduplicación entre portales y valoración por comparables. | Python, httpx, selectolax, PostgreSQL | Funcional |
+| [Vídeos didácticos de IA](https://github.com/pau-olive/videos-didacticos-ia) | Quince vídeos de repaso de IA y Big Data escritos como código, con animaciones de Manim y voz en español generada por TTS. | Python, Manim, edge-tts, PyAV | Funcional |
 
 ### Juegos
 
