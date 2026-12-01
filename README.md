@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-18181b?style=flat-square&labelColor=09090b"></a>
   <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-18181b?style=flat-square&logo=linkedin&labelColor=09090b"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-33-18181b?style=flat-square&labelColor=09090b">
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-34-18181b?style=flat-square&labelColor=09090b">
 </p>
 
 ## Quién soy
@@ -72,25 +72,33 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/pau-olive/moodi"><img src="https://raw.githubusercontent.com/pau-olive/moodi/main/docs/cover.png" alt="moodi"></a>
+<h3><a href="https://github.com/pau-olive/moodi">moodi</a></h3>
+<p>App social para compartir tu mood con la gente que tienes cerca, publicada en App Store y Google Play.</p>
+<p><sub>Flutter · Dart · Firebase · Cloud Firestore</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/pau-olive/open-profit"><img src="https://raw.githubusercontent.com/pau-olive/open-profit/main/docs/cover.png" alt="Open Profit"></a>
 <h3><a href="https://github.com/pau-olive/open-profit">Open Profit</a></h3>
 <p>SaaS para vendedores de Amazon que encuentra productos rentables comparando tiendas online con 10 mercados de Amazon.</p>
 <p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/pau-olive/segundea"><img src="https://raw.githubusercontent.com/pau-olive/segundea/main/docs/cover.png" alt="Segundea"></a>
 <h3><a href="https://github.com/pau-olive/segundea">Segundea</a></h3>
 <p>Radar del mercado de segunda mano que tasa por ventas reales, ordena oportunidades por beneficio neto y negocia en borrador.</p>
 <p><sub>Python · FastAPI · PostgreSQL · React</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/pau-olive/codi-vermell"><img src="https://raw.githubusercontent.com/pau-olive/codi-vermell/main/docs/cover.png" alt="Codi Vermell"></a>
 <h3><a href="https://github.com/pau-olive/codi-vermell">Codi Vermell</a></h3>
 <p>Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis.</p>
 <p><sub>JavaScript · Three.js · Node.js · WebGL</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/pau-olive/kingstar-discover"><img src="https://raw.githubusercontent.com/pau-olive/kingstar-discover/main/docs/cover.png" alt="KingStar Discover"></a>
 <h3><a href="https://github.com/pau-olive/kingstar-discover">KingStar Discover</a></h3>
@@ -123,6 +131,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
+| [moodi](https://github.com/pau-olive/moodi) | App social para compartir tu mood con la gente que tienes cerca, publicada en App Store y Google Play. | Flutter, Dart, Firebase, Cloud Firestore | En producción |
 | [Teselia Equipo](https://github.com/pau-olive/teselia-equipo-app) | App móvil del equipo comercial de una empresa inmobiliaria (anonimizada): clientes, activos, agenda, tareas y llamadas con revisión por IA. | TypeScript, React Native, Expo, Kotlin | Funcional |
 | [Urban Barber](https://github.com/pau-olive/urban-barber-app) · [demo](https://pau-olive.github.io/urban-barber-app/) | App móvil de reservas y panel de gestión para una barbería, con versión web y modo demo. | TypeScript, React Native, Expo, expo-router | Funcional |
 
