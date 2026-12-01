@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://pau-olive.github.io"><img alt="Web" src="https://img.shields.io/badge/web-pau--olive.github.io-18181b?style=flat-square&labelColor=09090b"></a>
   <a href="https://www.linkedin.com/in/pauoliv%C3%A9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pau%20Oliv%C3%A9-18181b?style=flat-square&logo=linkedin&labelColor=09090b"></a>
-  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-32-18181b?style=flat-square&labelColor=09090b">
+  <img alt="Proyectos" src="https://img.shields.io/badge/proyectos%20p%C3%BAblicos-33-18181b?style=flat-square&labelColor=09090b">
 </p>
 
 ## Quién soy
@@ -106,6 +106,7 @@ infra     Linux · Docker · Nginx/Caddy · Cloudflare · systemd · redes y seg
 
 | Proyecto | Qué es | Tecnologías | Estado |
 |---|---|---|---|
+| [CV Autopilot](https://github.com/pau-olive/cv-autopilot) | Adapta el CV y la carta a cada oferta con IA sin inventar nada y genera PDF listos para ATS. | Python, FastAPI, Jinja2, WeasyPrint | Funcional |
 | [Eco](https://github.com/pau-olive/eco-linea-ia) | Asistente telefónico con IA que llama o contesta por una línea móvil real, conversa en español y cualifica el contacto. | Python, FastAPI, faster-whisper, Asterisk | Prototipo |
 | [Estudia Mac](https://github.com/pau-olive/estudia-mac) | Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo. | Python, FastAPI, SQLite, Claude | Funcional |
 | [Faro](https://github.com/pau-olive/faro-asistente-ia) | Asistente de IA para un CRM inmobiliario que consulta la base de datos con los permisos de quien pregunta. | Node.js, Claude Agent SDK, MCP, SQLite | Funcional |
